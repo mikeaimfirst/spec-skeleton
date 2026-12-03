@@ -1,0 +1,10 @@
+{
+  "version": "v1",
+  "name": "format-on-save",
+  "trigger": "PostFileSave",
+  "matcher": "*.{ts,tsx,css,md}",
+  "action": {
+    "type": "command",
+    "command": "npx prettier --write ."
+  }
+}

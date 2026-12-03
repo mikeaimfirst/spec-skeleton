@@ -1,0 +1,158 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Create the repository layout from structure.md.": [
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796273938364
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796273941101
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274003229
+      }
+    ],
+    "2. Add LICENSE (MIT) at the root.": [
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796273938391
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274005709
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274014311
+      }
+    ],
+    "3. Add .gitignore that does not list .kiro; verify with git check-ignore.": [
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796273938405
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274015605
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274059399
+      }
+    ],
+    "4. Implement Button, Card, ProgressBar, VoteBar in packages/ui.": [
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796273938417
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274061138
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274191977
+      }
+    ],
+    "5. Verify each component renders at 375px without overflow.": [
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796273938431
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274193936
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274561098
+      }
+    ],
+    "6. Write template/README.md with the 5 steps.": [
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796273938443
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274564127
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274588225
+      }
+    ],
+    "7. Write template/checklist.md and template/audit-log.md.": [
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796273938457
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274589959
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274628114
+      }
+    ],
+    "8. Add template/hash-manifest.mjs and verify it lists files correctly.": [
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796273938471
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274629324
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274654225
+      }
+    ],
+    "9. Write the root README.md including the \"How Kiro was used\" section.": [
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796273938486
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274657894
+      },
+      {
+        "executionId": "cb7c1ec6-679c-474e-a308-efce438a0955",
+        "chatSessionId": "sess_d5304518-ea2e-41f2-a551-b3c27a7b4004",
+        "timestamp": 1796274699616
+      }
+    ]
+  }
+}

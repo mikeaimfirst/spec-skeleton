@@ -1,0 +1,136 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Build the checklist page with 12 seed items and hints.": [
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279342883
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279347555
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279804808
+      }
+    ],
+    "2. Implement ticking with localStorage persistence.": [
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279342917
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279806641
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279931829
+      }
+    ],
+    "3. Build the progress bar with live updates.": [
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279343001
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279933574
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796280103946
+      }
+    ],
+    "4. Implement copy-as-text sharing.": [
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279343035
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796280106916
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796280215877
+      }
+    ],
+    "5. Implement the completed state when all items are found.": [
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279343056
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796280217481
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796280327424
+      }
+    ],
+    "6. Reload test: ticks persist.": [
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279343069
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796280329967
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796280617658
+      }
+    ],
+    "7. Complete-all test: the completed state shows.": [
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279343083
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796280620037
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796280845984
+      }
+    ],
+    "8. 375px check.": [
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796279343097
+      },
+      {
+        "executionId": "37ea420e-2fdf-46e7-8cd1-36fdba643886",
+        "chatSessionId": "sess_72d955f3-6201-451c-83a3-6cd28ec4c0fa",
+        "timestamp": 1796280848099
+      }
+    ]
+  }
+}

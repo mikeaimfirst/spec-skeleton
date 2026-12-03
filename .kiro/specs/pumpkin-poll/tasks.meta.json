@@ -1,0 +1,158 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Build the gallery page with seed costumes and CostumeCard.": [
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796275625155
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796275628798
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276003579
+      }
+    ],
+    "2. Implement voting with localStorage, one vote per costume per browser.": [
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796275625179
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276005641
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276108080
+      }
+    ],
+    "3. Show the voted state on cards after voting.": [
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796275625195
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276109854
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276219045
+      }
+    ],
+    "4. Build the results page ranked by votes with live updates.": [
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796275625208
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276223444
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276365470
+      }
+    ],
+    "5. Build the submit page (name, category, one image).": [
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796275625222
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276366984
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276491431
+      }
+    ],
+    "6. Verify a submitted costume appears in the gallery.": [
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796275625236
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276493196
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276614421
+      }
+    ],
+    "7. Reload test: votes and submitted costumes persist.": [
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796275625247
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276620186
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276889294
+      }
+    ],
+    "8. Double-vote test: the second vote on one costume is refused.": [
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796275625261
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276891261
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276982675
+      }
+    ],
+    "9. 375px check on all four pages.": [
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796275625274
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796276984630
+      },
+      {
+        "executionId": "8b3a2099-770a-4d0c-9a0e-9c422e3c75fe",
+        "chatSessionId": "sess_d8656dbe-659b-4704-8aa7-4c01fcc6644e",
+        "timestamp": 1796277784328
+      }
+    ]
+  }
+}

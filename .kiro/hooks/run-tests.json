@@ -1,0 +1,10 @@
+{
+  "version": "v1",
+  "name": "run-tests-on-save",
+  "trigger": "PostFileSave",
+  "matcher": "*.test.*",
+  "action": {
+    "type": "command",
+    "command": "npm test"
+  }
+}
